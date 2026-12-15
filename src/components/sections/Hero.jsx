@@ -19,7 +19,7 @@ function Hero() {
           </h2>
 
           <p className="text-slate-400 font-light mt-4 text-base md:text-xl max-w-lg">
-            An MBA student,aspiring Business Analyst, and Frontend Developer
+            An MBA student, aspiring Business Analyst, and Frontend Developer
             with a passion for technology, data, and problem-solving.
           </p>
 
