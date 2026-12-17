@@ -25,7 +25,7 @@ function Contact() {
           </a>
 
           <a
-            href="https://github.com/dashboard"
+            href="https://github.com/Prerna-ak"
             target="_blank"
             className="flex items-center gap-2 text-slate-400 hover:text-blue-600 transition-all duration-300 ease-in-out"
           >
