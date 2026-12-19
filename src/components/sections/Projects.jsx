@@ -43,6 +43,17 @@ function Projects() {
         ]}
       />
 
+        <ProjectCard
+        title="Financial Ratio Analysis : Mankind Pharma and Cipla Ltd"
+        description="Analysed three years of fininancial data for two pharmaceutical companies. Studied liquidity, profitability and solvency ratios, compared the performance of the two companies and interpreted the financial results"
+        tags={[
+          "Liquidity Ratios",
+          "Profitability Ratios",
+          "Solvency Ratios",
+          "Peer Comparison",
+        ]}
+      />
+
       <ProjectCard
         title="Northwind HR - HR Management System"
         description="A full HRMS web app with three role-based view (HR Admin, Manager, Employee), analytics dashboard and an AI-powered HR chatbot. Built as a database-free demo with a shared mock dataset, a dark, futuristic dashboard UI and Vercel-ready serverless chat endpoint."
